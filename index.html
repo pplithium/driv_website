@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driv | Sweat Equity. Real Value.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #121418;
+            --card-bg: #1E2128;
+            --primary-accent: #00D2FF; /* Nordic Blue */
+            --secondary-accent: #E57373; /* Streak Red */
+            --text-main: #FFFFFF;
+            --text-dim: #A0A0A0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 80px 24px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(0,210,255,0.1) 0%, rgba(18,20,24,0) 100%);
+        }
+
+        h1 {
+            font-size: 80px;
+            font-weight: 900;
+            margin: 0;
+            letter-spacing: -4px;
+            text-transform: uppercase;
+        }
+
+        .tagline {
+            font-size: 20px;
+            color: var(--primary-accent);
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 80px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 32px;
+            border-radius: 24px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-top: 0;
+            color: var(--primary-accent);
+        }
+
+        p {
+            color: var(--text-dim);
+            font-size: 16px;
+        }
+
+        .footer-info {
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 40px;
+            margin-top: 80px;
+        }
+
+        .legal-link {
+            color: var(--text-dim);
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .legal-link:hover {
+            color: var(--primary-accent);
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 48px; letter-spacing: -2px; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DRIV</h1>
+    <div class="tagline">Sweat Equity Reimagined</div>
+    <p style="max-width: 600px; margin: 0 auto;">Driv transforms your physical movement into real-world purchasing power. By decoupling the competitive league economy from personal milestones, we ensure fitness remains fair, rewarding, and addictive.</p>
+</header>
+
+<div class="container">
+    <div class="grid">
+        <div class="card">
+            <h2>The Lux Economy</h2>
+            <p>Earn Lux (LX) through passive steps, intentional workouts, and high-intensity sessions. Our ecosystem syncs directly with Apple Health, Google Health Connect, Garmin, and Strava.</p>
+        </div>
+        <div class="card">
+            <h2>Fair Play First</h2>
+            <p>We decouple personal streaks from league standings. Your milestones are your own, ensuring competitive play remains skill-based while personal growth stays consistent.</p>
+        </div>
+    </div>
+
+    <section id="privacy">
+        <h2>Privacy & Data Security</h2>
+        <p>At Driv, your health data is your own. We utilize secure OAuth 2.0 protocols to link with providers like Strava and Garmin. We do not sell your biometric data to third parties. All processing is done to calculate your daily Lux rewards and update your competitive standing.</p>
+    </section>
+
+    <section id="support" style="margin-top: 60px;">
+        <h2>Support</h2>
+        <p>Need help with your account or integration? Open an issue on our GitHub repository or contact our team through the app's settings menu.</p>
+    </section>
+
+    <div class="footer-info">
+        <a href="#" class="legal-link">Privacy Policy</a>
+        <a href="#" class="legal-link">Terms of Service</a>
+        <a href="#" class="legal-link">EULA</a>
+        <p style="font-size: 10px; margin-top: 40px;">&copy; 2026 Driv Ecosystem. All rights reserved.</p>
+    </div>
+</div>
+
+</body>
+</html>
